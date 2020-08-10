@@ -61,3 +61,12 @@ Create a PostgreSQL test database named: `chat_api_test`, and run:
 ```
 mix test
 ```
+
+
+## Running compiler on file change
+
+_Note_: Make sure you are running this inside of ChatApi otherwise it'll trigger on UI changes
+
+```
+./scripts/compile_watch.sh
+```
