@@ -70,3 +70,18 @@ _Note_: Make sure you are running this inside of ChatApi otherwise it'll trigger
 ```
 ./scripts/compile_watch.sh
 ```
+
+## Setting up email alerts
+
+Set the environment variables in the [`.env.example`](https://github.com/papercups-io/papercups/blob/master/.env.example) file.
+
+At the moment we only support [Mailgun](https://www.mailgun.com/) — other messaging channels are coming soon!
+
+## Deploying
+
+We currently use Heroku for deployments. (This is for internal use only.)
+
+```
+git push heroku master
+heroku run "POOL_SIZE=2 mix ecto.migrate"
+```
