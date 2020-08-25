@@ -1,5 +1,3 @@
-## Setting up Slack
-
 If you plan on self-hosting Papercups, you'll need to set up your own Slack app if you want to handle messaging through Slack.
 
 ***NB**: if you're not self-hosting, you can probably ignore this guide :)*
