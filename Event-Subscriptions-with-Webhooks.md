@@ -1,5 +1,3 @@
-# Event Subscriptions with Webhooks
-
 If you want to build your own integrations, you can quickly subscribe to Papercups events (e.g. `message:created`) via webhooks.
 
 ## Setting up a webhook
