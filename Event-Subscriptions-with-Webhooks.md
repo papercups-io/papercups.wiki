@@ -61,4 +61,4 @@ As an example, the `message:created` event request body would look something lik
 }
 ```
 
-To see some examples of webhook integrations, check out this demo: (coming soon!)
+To see some examples of webhook integrations, check out this demo: https://github.com/reichert621/papercups-webhooks-demo
