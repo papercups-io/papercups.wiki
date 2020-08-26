@@ -13,6 +13,7 @@ If you'd like to learn more about the product, check out:
 
 - [Our features](https://github.com/papercups-io/papercups#features) (work-in-progress)
 - [Our roadmap](https://github.com/papercups-io/papercups/wiki/Roadmap) (work-in-progress)
+- [Latest product updates](https://github.com/papercups-io/papercups/wiki/Changelog) :rocket:
 
 ## Demo
 
