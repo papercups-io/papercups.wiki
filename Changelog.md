@@ -1,5 +1,17 @@
 We'll post products updates here as often as we can!
 
+### Friday, 28 August
+
+- Added a new **Customers UI** to the dashboard [0]
+- Added an alert to the Integrations page about a **known Slack issue** [1]
+
+_[0] Customers UI (beta):_
+> <img width="800" alt="Customers UI" src="https://user-images.githubusercontent.com/5264279/91613987-a1d47e00-e94e-11ea-99c4-72eb0688db88.png">
+
+_[1] Slack integration alert:_
+> <img width="800" alt="Slack integration alert" src="https://user-images.githubusercontent.com/5264279/91459293-7705ff00-e854-11ea-967f-836de45f9846.png">
+
+
 ### Tuesday, 25 August
 
 - Added support for **webhook integrations** [0]
