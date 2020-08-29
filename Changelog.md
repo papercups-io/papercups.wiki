@@ -15,6 +15,7 @@ _[1] Slack integration alert:_
 ### Tuesday, 25 August
 
 - Added support for **webhook integrations** [0]
+  - Docs: https://github.com/papercups-io/papercups/wiki/Event-Subscriptions-with-Webhooks
 - Added more customer metadata to the dashboard [1]
 - Added **more customer metadata to Slack messages** [2]
 - Added ability to **disable registration** without invitation for self-hosted instances
