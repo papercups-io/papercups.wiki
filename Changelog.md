@@ -31,3 +31,9 @@ _[1] Customer metadata in dashboard:_
 _[2] Customer metadata in Slack:_
 > <img width="600" alt="Slack" src="https://user-images.githubusercontent.com/5264279/91188044-d92cfb80-e6be-11ea-9dab-7a6763c199c5.png">
 
+### Thursday, 20 August
+
+- Added **support for React Native**: https://github.com/papercups-io/chat-widget-native [0]
+
+_[0] React Native support:_
+> <img width="400" alt="React Native" src="https://user-images.githubusercontent.com/5264279/90348303-6c04d080-e003-11ea-8976-6f9d355ca4c8.png">
