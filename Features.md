@@ -1,3 +1,14 @@
+## Overview
+
+- **Custom chat widget** - a customizable chat widget you can embed on your website to talk to your customers
+- **React support** - embed the chat widget as a [React component](https://github.com/papercups-io/chat-widget#using-in-react), or a simple [HTML snippet](https://github.com/papercups-io/chat-widget#using-in-html)
+- **React Native support (alpha)** - embed the chat widget in your [React Native](https://github.com/papercups-io/chat-widget-native#papercups-iochat-widget-native) app (work in progress)
+- **Slack integration** - connect with Slack, so you can view and reply to messages directly from a Slack channel
+- **Markdown and emoji support** - use markdown and emoji to add character to your messages!
+- **Invite your team** - send invite links to your teammates to join your account
+- **Conversation management** - close, assign, and prioritize conversations
+- **Built on Elixir** - optimized for responsiveness, fault-tolerance, and support for realtime updates
+
 ## Customizable Chat Widget
 
 Customize our chat widget as much as you like. Set the title, description, theme color, and much more!
@@ -6,9 +17,15 @@ Customize our chat widget as much as you like. Set the title, description, theme
 
 ## A feature-rich dashboard
 
-Respond to your users directly from our dashboard. You can assign, prioritize, and close all your conversations here.
+Respond to your users directly from our dashboard, using markdown and emojis! You can assign, prioritize, and close all your conversations here.
 
 <img width="800" alt="Dashboard" src="https://user-images.githubusercontent.com/5264279/91732809-c01cc280-eb76-11ea-9c82-4b1018792405.png">
+
+## Markdown and emoji support
+
+Express yourself freely with `markdown` and emoji support 🎉 
+
+<img width="800" alt="Markdown" src="https://user-images.githubusercontent.com/5264279/91738047-ee51d080-eb7d-11ea-827f-691d1c69c620.png">
 
 ## 3rd-party Integrations
 
