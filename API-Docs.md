@@ -1,5 +1,7 @@
 ## Work in progress
 
+To see the latest updates to our Swagger API docs, visit https://app.papercups.io/api/swagger/index.html
+
 Documentation for the API is available via Swagger/OpenAPI. The best way to access them at the moment is to run the following in your dev environment:
 
 ```
