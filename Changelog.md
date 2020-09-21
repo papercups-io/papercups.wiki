@@ -1,5 +1,16 @@
 We'll post products updates here as often as we can!
 
+### Monday, 7 September
+
+- Added the ability to display your **online status** in the chat widget [0]
+- Display more **metadata** in the Customers UI [1]
+
+_[0] Online/offline status in chat widget:_
+> <img width="400" alt="Online status" src="https://user-images.githubusercontent.com/5264279/92402851-506e8080-f0fe-11ea-90c8-730a37c001e3.png">
+
+_[1] Customer metadata:_
+> <img width="800" alt="Customer metadata" src="https://user-images.githubusercontent.com/5264279/92283529-128b1580-eece-11ea-8203-cf2d101554a9.gif">
+
 ### Friday, 28 August
 
 - Added a new **Customers UI** to the dashboard [0]
