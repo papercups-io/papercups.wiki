@@ -1,5 +1,62 @@
 We'll post products updates here as often as we can!
 
+### Friday, 18 September
+
+- Added "admin" and "user" roles to start restricting access to certain functionality [0]
+- Added support for storing ad hoc metadata on a customer [1]
+- Added support for callbacks in chat widget [2] 
+- Display company name instead of "Bot" in chat widget
+- Added initial API docs (work-in-progress): https://github.com/papercups-io/papercups/wiki/API-Docs
+- Fix Slack messages not triggering webhook events 🐞 
+
+_[0] Admin vs User roles:_
+> <img width="800" alt="Admin role" src="https://user-images.githubusercontent.com/5264279/93624035-acae8b80-f9ad-11ea-9549-9e21eb247177.png
+">
+
+_[1] Ad hoc customer metadata in chat widget config:_
+
+```javascript
+<script>
+  window.Papercups = {
+    config: {
+      // ...
+      customer: {
+        name: 'Test User',
+        email: 'test@test.com',
+        external_id: '123',
+        // Add whatever extra info you like here
+        metadata: {
+          plan: 'starter',
+          registered_at: '2020-09-01',
+          age: 25,
+          valid: true,
+        },
+      },
+    },
+  };
+</script>
+```
+
+_[2] New chat widget callbacks:_
+
+```javascript
+  onChatOpened?: () => void;
+  onChatClosed?: () => void;
+  onMessageSent?: (message: Message) => void;
+  onMessageReceived?: (message: Message) => void;
+```
+
+### Thursday, 10 September
+
+- [[Beta]](https://github.com/papercups-io/papercups/pull/216) Your customers with valid email addresses will now be notified via email in case they miss a message from you 🎉 
+- Users can now reset their passwords [0]
+
+_[0] Reset password:_
+| Step 1 | Step 2 | Step 3 |  
+|---|---|---|
+| <img alt="Reset password 1" src="https://user-images.githubusercontent.com/5264279/92841795-c437b400-f3b0-11ea-8489-fd5f7a89eed2.png"> | <img alt="Reset password 2" src="https://user-images.githubusercontent.com/5264279/92841796-c4d04a80-f3b0-11ea-9e39-6c211ab4f49c.png"> | <img alt="Reset password 3" src="https://user-images.githubusercontent.com/5264279/92841961-f34e2580-f3b0-11ea-9086-fbc86a2a596f.png"> | 
+
+
 ### Monday, 7 September
 
 - Added the ability to display your **online status** in the chat widget [0]
