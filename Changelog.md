@@ -2,7 +2,7 @@ We'll post products updates here as often as we can!
 
 ### Friday, 25 September
 
-- Admin users can **disable members** of their team [0]
+- Admin users can now **disable members** of their team [0]
 - Removed console logs from production
 - Added **`debug` mode** for better development experience [1]
   - Can be enabled by adding `?debug=1` to the query string, or setting the `REACT_APP_DEBUG_MODE_ENABLED` environment variable to `1` (`true`)
