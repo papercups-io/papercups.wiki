@@ -1,12 +1,36 @@
 We'll post products updates here as often as we can!
 
+### Friday, 25 September
+
+- Admin users can **disable members** of their team [0]
+- Removed console logs from production
+- Added **`debug` mode** for better development experience [1]
+  - Can be enabled by adding `?debug=1` to the query string, or setting the `REACT_APP_DEBUG_MODE_ENABLED` environment variable to `1` (`true`)
+- We now display more customer info at the top of each conversation window [2]
+- [Beta] Added support for **programmatically opening/closing** chat widget [3]
+  - Available in `"@papercups-io/chat-widget": "^1.1.0-beta.3"`
+
+_[0] Admin disabling user:_
+| Admin view | User view |  
+|---|---|
+| <img alt="Admin view" src="https://user-images.githubusercontent.com/5264279/93922581-1f867200-fce0-11ea-91ec-0f5548ade0de.png"> | <img alt="User view" src="https://user-images.githubusercontent.com/5264279/93922583-1f867200-fce0-11ea-801a-4cb516e07879.png"> |
+
+_[1] Debug mode:_
+> <img width="800" alt="Debug mode" src="https://user-images.githubusercontent.com/5264279/94451891-f0a74a80-017c-11eb-89d1-c453c744e0af.gif">
+
+_[2] More customer details:_
+> <img width="800" alt="More customer details" src="https://user-images.githubusercontent.com/5264279/94452523-a1154e80-017d-11eb-9756-a68be8fbbc4d.png">
+
+_[3] Programmatically toggle chat widget (beta):_
+> <img width="800" alt="Toggle chat widget" src="https://user-images.githubusercontent.com/5264279/94452042-1cc2cb80-017d-11eb-9550-d0b92a12b2b0.gif">
+
 ### Friday, 18 September
 
-- Added "admin" and "user" roles to start restricting access to certain functionality [0]
-- Added support for storing ad hoc metadata on a customer [1]
-- Added support for callbacks in chat widget [2] 
+- Added **"admin" and "user" roles** to start restricting access to certain functionality [0]
+- Added support for storing **ad hoc metadata** on a customer [1]
+- Added **support for callbacks** in chat widget [2] 
 - Display company name instead of "Bot" in chat widget
-- Added initial API docs (work-in-progress): https://github.com/papercups-io/papercups/wiki/API-Docs
+- Added initial **API docs** (work-in-progress): https://github.com/papercups-io/papercups/wiki/API-Docs
 - Fix Slack messages not triggering webhook events 🐞 
 
 _[0] Admin vs User roles:_
@@ -48,8 +72,8 @@ _[2] New chat widget callbacks:_
 
 ### Thursday, 10 September
 
-- [[Beta]](https://github.com/papercups-io/papercups/pull/216) Your customers with valid email addresses will now be notified via email in case they miss a message from you 🎉 
-- Users can now reset their passwords [0]
+- [[Beta]](https://github.com/papercups-io/papercups/pull/216) Your customers with valid email addresses will now be **notified via email** in case they miss a message from you 🎉 
+- Users can now **reset their passwords** [0]
 
 _[0] Reset password:_
 | Step 1 | Step 2 | Step 3 |  
