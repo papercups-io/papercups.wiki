@@ -2,7 +2,7 @@ The month of October happens to be “[Hacktober Fest](https://hacktoberfest.dig
 
 What does this mean? 
 
-Well, maybe I should start with what this _doesn’t_ mean — it doesn’t mean that we will be neglecting our existing users, or their problems and requests. (So if you’re a current consumer of the product, don’t worry! We haven’t forgotten about you ❤)
+Well, maybe I should start with what this _doesn’t_ mean — it doesn’t mean that we will be neglecting our existing users, or their problems and requests. Our users will always come first. (So if you’re a current consumer of the product, don’t worry! We haven’t forgotten about you ❤)
 
 What it _does_ mean is that we want to set up some short term goals and features that will be fun and challenging to work on. Now, it would be easy to write up a bunch of tickets requesting help with setting up more of our docs, or handling much of the busywork involved in maintaining an open source project. But we don’t want to do that. (Unless this is something you enjoy, in which case… let us know!)
 
