@@ -1,3 +1,14 @@
+## tl;dr
+
+We want to:
+- [Build cool sh*t](#building-cool-sht)
+- [Build our community](#building-our-community)
+- [Build excitement around Elixir](#building-excitement-around-elixir)
+
+_And plan on offering some prizes to our top contributors! (TBD)_
+
+## Background
+
 The month of October happens to be “[Hacktober Fest](https://hacktoberfest.digitalocean.com/details)”, so we decided that for the next 31 days, our primary focus will be on the developer community around Papercups 🙂 
 
 What does this mean? 
