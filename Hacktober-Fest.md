@@ -65,7 +65,7 @@ I also want to use this month as an opportunity to build some excitement around 
 
 I’d love to see Elixir grow in popularity, and contribute to that growth. So even if you’re just getting started on your Elixir journey, or haven’t even begun, don’t hesitate to reach out! We’d love to help you begin 🙂 
 
-In the meantime, if you haven’t already seen it, check out this excellent talk on “The Soul of Erlang and Elixir” by Sasa Juric:
+In the meantime, if you haven’t already seen it, check out this excellent talk on “The Soul of Erlang and Elixir” by Saša Jurić:
 
 [![The Soul of Erlang and Elixir](http://img.youtube.com/vi/JvBT4XBdoUE/0.jpg)](http://www.youtube.com/watch?v=JvBT4XBdoUE "The Soul of Erlang and Elixir")
 
