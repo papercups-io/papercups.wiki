@@ -1,5 +1,29 @@
 We'll post products updates here as often as we can!
 
+### Friday, 9 October
+
+- We released our **FAQ chatbot** demo 🤖 [0]
+  - Check it out! https://app.papercups.io/bot/demo
+- Added ability to **set working hours** [1]
+- **Customer details** are shown in the Conversations UI by default [2]
+- You can now add **tags** to your customers and conversations [3]
+- Released **v1.1.0** of our [chat widget](https://github.com/papercups-io/chat-widget)
+- Added an **Easter Egg** to our chat 🔥 
+  - Try going to our [demo page](https://app.papercups.io/demo) and asking **"What is 2^11?"** in the chat window! 🤓 
+
+_[0] FAQ chatbot:_
+> <img width="800" alt="FAQ Chatbot" src="https://user-images.githubusercontent.com/4218509/94747421-b6cc7480-0333-11eb-9a8f-807eb794b0a0.png">
+
+_[1] Working hours:_
+> <img width="800" alt="Working hours" src="https://user-images.githubusercontent.com/5264279/94756971-00828280-0367-11eb-8917-133591800fdc.png">
+
+_[2] Customer details:_
+> <img width="800" alt="Customer details" src="https://user-images.githubusercontent.com/5264279/95757987-d89ff280-0c75-11eb-85c2-72d6c8127f39.png">
+
+_[3] Customer tags:_
+> <img width="800" alt="Customer tags" src="https://user-images.githubusercontent.com/5264279/95757986-d89ff280-0c75-11eb-8d6d-55932e62c30e.png">
+
+
 ### Friday, 25 September
 
 - Admin users can now **disable members** of their team [0]
