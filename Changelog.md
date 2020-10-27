@@ -13,6 +13,13 @@ _[0] Storytime:_
 _[1] Hidden chat widget:_
 > <img width="800" alt="Hidden chat widget" src="https://user-images.githubusercontent.com/5264279/97244402-04bb8780-17cf-11eb-9a30-08333a1d71ea.gif">
 
+### Monday, 19 October
+
+- Fixed issues with running app in Docker
+- Added an API endpoint to **export customer data in CSV format**
+- Added ability to **delete closed conversations**
+- Improved tests, fixed some bugs, and added better type checking 🎉 
+
 ### Friday, 9 October
 
 - We released our **FAQ chatbot** demo 🤖 [0]
