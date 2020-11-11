@@ -8,7 +8,7 @@
 - **Invite your team** - send invite links to your teammates to join your account
 - **Conversation management** - close, assign, and prioritize conversations
 - **Analytics dashboard** - track and analyze customer communication
-- **Screen sharing** - observe and interact with your users in real-time
+- **Screen sharing** - observe and interact with your users in real-time with [Storytime](https://github.com/papercups-io/storytime)
 - **Built on Elixir** - optimized for responsiveness, fault-tolerance, and support for realtime updates
 
 ## Customizable Chat Widget
