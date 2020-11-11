@@ -7,6 +7,8 @@
 - **Markdown and emoji support** - use markdown and emoji to add character to your messages!
 - **Invite your team** - send invite links to your teammates to join your account
 - **Conversation management** - close, assign, and prioritize conversations
+- **Analytics dashboard** - track and analyze customer communication
+- **Screen sharing** - observe and interact with your users in real-time
 - **Built on Elixir** - optimized for responsiveness, fault-tolerance, and support for realtime updates
 
 ## Customizable Chat Widget
@@ -19,7 +21,7 @@ Customize our chat widget as much as you like. Set the title, description, theme
 
 Respond to your users directly from our dashboard, using markdown and emojis! You can assign, prioritize, and close all your conversations here.
 
-<img width="800" alt="Dashboard" src="https://user-images.githubusercontent.com/5264279/91732809-c01cc280-eb76-11ea-9c82-4b1018792405.png">
+<img width="800" alt="Dashboard" src="https://user-images.githubusercontent.com/5264279/95757987-d89ff280-0c75-11eb-85c2-72d6c8127f39.png">
 
 ## Markdown and emoji support
 
@@ -40,6 +42,18 @@ Set up your own custom integrations by subscribing to Papercups events via webho
 <img width="800" alt="Webhook modal" src="https://user-images.githubusercontent.com/5264279/91736978-7c2cbc00-eb7c-11ea-94fa-8ec337a4b2f4.png">
 
 <img width="800" alt="Webhook table" src="https://user-images.githubusercontent.com/5264279/91732816-c1e68600-eb76-11ea-84ff-888e4d7c804f.png">
+
+## Analytics dashboard
+
+Gain insights into your customer communication data.
+
+<img width="800" alt="Reporting" src="https://user-images.githubusercontent.com/5264279/97723684-70894300-1aa2-11eb-90ae-60a49685a4c8.png">
+
+## Screen sharing
+
+Observe and interact with your users in real-time with our Storytime feature!
+
+<img width="800" alt="Storytime" src="https://user-images.githubusercontent.com/5264279/96898977-56c27d00-145e-11eb-907b-ca8db13a0fa0.gif">
 
 ## Lightweight CRM (coming soon!)
 
