@@ -1,6 +1,29 @@
-## Getting started
-
 Papercups runs on Elixir/Phoenix, with a TypeScript React app for the frontend.
+
+## Setup with `asdf` (recommended)
+
+First, you'll need to install the following:
+- Install [PostgreSQL](https://wiki.postgresql.org/wiki/Detailed_installation_guides)
+- Install [asdf](https://asdf-vm.com/#/core-manage-asdf?id=install)
+- Install [Erlang dependencies](https://github.com/asdf-vm/asdf-erlang#before-asdf-install)
+
+Once that's all set, clone the repo:
+```
+git clone git@github.com:papercups-io/papercups.git
+cd papercups
+```
+
+And install all our dependencies:
+```
+asdf install
+mix local.hex
+mix deps.get
+npm install --prefix=assets # cd assets && npm install
+mix ecto.setup
+mix phx.server
+```
+
+## Manual setup (deprecated)
 
 If you haven't installed Elixir, Phoenix, NodeJS, and PostgresQL yet, you can find some great instructions here: https://hexdocs.pm/phoenix/installation.html
 
@@ -31,20 +54,27 @@ mix archive.install hex phx_new 1.5.4
 - Install NodeJS: https://nodejs.org/en/download/
 - Install PostgresQL: https://wiki.postgresql.org/wiki/Detailed_installation_guides
 
+### Cloning the repo
+
+```
+git clone git@github.com:papercups-io/papercups.git
+cd papercups
+```
+
 ### To start your server
 
 - Install backend dependencies with `mix deps.get`
-- Install frontend dependencies with `cd assets && npm install`
+- Install frontend dependencies with `npm install --prefix=assets` (or `cd assets && npm install`)
 - Create and migrate your database with `mix ecto.setup`
 - Start the server with `mix phx.server`
 
 This will automatically start up the React frontend in watch mode on `localhost:3000`, with the API running on `localhost:4000`.
 
-### To start client side
+## Frontend development
 
 The frontend code will start up automatically when you run `mix phx.server`, but for more information see: [assets/README.md](assets/README.md)
 
-### Developing on Docker
+## Developing on Docker
 
 You can edit your local code when developing with docker and it will update in the container.
 
@@ -62,15 +92,6 @@ Create a PostgreSQL test database named: `chat_api_test`, and run:
 mix test
 ```
 
-
-## Running compiler on file change
-
-_Note_: Make sure you are running this inside of ChatApi otherwise it'll trigger on UI changes
-
-```
-./scripts/compile_watch.sh
-```
-
 ## Setting up email alerts
 
 Set the environment variables in the [`.env.example`](https://github.com/papercups-io/papercups/blob/master/.env.example) file.
@@ -83,5 +104,4 @@ We currently use Heroku for deployments. (This is for internal use only.)
 
 ```
 git push heroku master
-heroku run "POOL_SIZE=2 mix ecto.migrate"
 ```
