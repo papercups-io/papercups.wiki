@@ -6,6 +6,7 @@ If you're looking to get started developing or self-hosting Papercups, check out
 
 - [Setting up your development environment](https://github.com/papercups-io/papercups/wiki/Development-Setup)
 - [Deploying Papercups to your own server](https://github.com/papercups-io/papercups/wiki/Deploying-with-Heroku) 
+- [Deploying Papercups on Docker](https://github.com/papercups-io/papercups/wiki/Deploying-with-Docker) 
 - [Setting up Slack in your own environment](https://github.com/papercups-io/papercups/wiki/Setting-up-Slack)
 - [Event subscriptions with webhooks](https://github.com/papercups-io/papercups/wiki/Event-Subscriptions-with-Webhooks) (work-in-progress)
 
