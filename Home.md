@@ -14,7 +14,7 @@ If you'd like to learn more about the product, check out:
 
 - [Our features](https://github.com/papercups-io/papercups/wiki/Features) (work-in-progress)
 - [Our roadmap](https://github.com/papercups-io/papercups/projects/2) (work-in-progress)
-- [Latest product updates](https://github.com/papercups-io/papercups/wiki/Changelog) :rocket:
+- [Latest product updates](https://github.com/papercups-io/papercups/projects/2) :rocket:
 
 ## Demo
 
