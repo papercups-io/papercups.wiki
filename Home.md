@@ -13,7 +13,7 @@ If you're looking to get started developing or self-hosting Papercups, check out
 If you'd like to learn more about the product, check out:
 
 - [Our features](https://github.com/papercups-io/papercups/wiki/Features) (work-in-progress)
-- [Our roadmap](https://github.com/papercups-io/papercups/wiki/Roadmap) (work-in-progress)
+- [Our roadmap](https://github.com/papercups-io/papercups/projects/2) (work-in-progress)
 - [Latest product updates](https://github.com/papercups-io/papercups/wiki/Changelog) :rocket:
 
 ## Demo
