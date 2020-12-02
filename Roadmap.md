@@ -1,1 +1,1 @@
-## WIP 🔨 
+See: https://github.com/papercups-io/papercups/projects/2
