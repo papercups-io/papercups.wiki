@@ -21,7 +21,7 @@ mix local.hex
 mix deps.get
 npm install --prefix=assets # cd assets && npm install
 mix ecto.setup
-mix phx.server
+mix phx.server # or `iex -S mix phx.server` for interactive mode
 ```
 
 ## Manual setup (deprecated)
@@ -67,7 +67,7 @@ cd papercups
 - Install backend dependencies with `mix deps.get`
 - Install frontend dependencies with `npm install --prefix=assets` (or `cd assets && npm install`)
 - Create and migrate your database with `mix ecto.setup`
-- Start the server with `mix phx.server`
+- Start the server with `mix phx.server` (or `iex -S mix phx.server` for interactive mode)
 
 This will automatically start up the React frontend in watch mode on `localhost:3000`, with the API running on `localhost:4000`.
 
