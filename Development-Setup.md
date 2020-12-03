@@ -4,6 +4,7 @@ Papercups runs on Elixir/Phoenix, with a TypeScript React app for the frontend.
 
 First, you'll need to install the following:
 - Install [PostgreSQL](https://wiki.postgresql.org/wiki/Detailed_installation_guides)
+- Install [Node](https://github.com/nvm-sh/nvm)
 - Install [asdf](https://asdf-vm.com/#/core-manage-asdf?id=install)
 - Install [Erlang dependencies](https://github.com/asdf-vm/asdf-erlang#before-asdf-install)
 
