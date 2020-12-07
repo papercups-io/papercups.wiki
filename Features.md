@@ -2,7 +2,7 @@
 
 - **Custom chat widget** - a [customizable chat widget](https://app.papercups.io/demo) you can embed on your website to talk to your customers
 - **React support** - embed the chat widget as a [React component](https://github.com/papercups-io/chat-widget#using-in-react), or a simple [HTML snippet](https://github.com/papercups-io/chat-widget#using-in-html)
-- **React Native support ** - embed the chat widget in your [React Native](https://github.com/papercups-io/chat-widget-native#papercups-iochat-widget-native) app
+- **React Native support** - embed the chat widget in your [React Native](https://github.com/papercups-io/chat-widget-native#papercups-iochat-widget-native) app
 - **Slack integration** - connect with Slack, so you can view and reply to messages directly from a Slack channel
 - **Markdown and emoji support** - use markdown and emoji to add character to your messages!
 - **Invite your team** - send invite links to your teammates to join your account
