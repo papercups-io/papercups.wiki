@@ -31,7 +31,7 @@ _[3] Test suite improvements:_
 ### Monday, 9 November
 
 - Added **conversation state updates** to our **Slack integration** [0]
-  - Huge thanks to **@jalford14** for helping out with this! 🎉 
+  - Huge thanks to **[@jalford14](https://github.com/jalford14)** for helping out with this! 🎉 
 - Added a **status indicator to Storytime** so you can distinguish between active and inactive users on your website [1]
 - We now start a new conversation with customers if the last conversation was closed
 - Fixed Slack message threads when you change your Slack integration to a new channel 🐞 
