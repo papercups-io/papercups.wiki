@@ -24,7 +24,7 @@ mix ecto.setup
 mix phx.server # or `iex -S mix phx.server` for interactive mode
 ```
 
-## Manual setup (deprecated)
+## Manual setup (if `asdf` isn't working)
 
 If you haven't installed Elixir, Phoenix, NodeJS, and PostgresQL yet, you can find some great instructions here: https://hexdocs.pm/phoenix/installation.html
 
